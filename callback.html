@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NTLI Publicador – Authorization</title><link rel="stylesheet" href="estilo.css"><link rel="icon" href="favicon.png"></head>
+<body><div class="band"><header><p class="app">NTLI Publicador</p><h1>Authorization received</h1>
+<p class="meta">You can close this window. The owner's desktop tool reads the code below.</p></header>
+<section><div class="n">✓</div><div><h2>Authorization code</h2><p><code id="c" style="word-break:break-all"></code></p>
+<p id="e" style="color:var(--red)"></p></div></section></div>
+<script>const q=new URLSearchParams(location.search);document.getElementById('c').textContent=q.get('code')||'(none)';if(q.get('error'))document.getElementById('e').textContent='Error: '+q.get('error')+' '+(q.get('error_description')||'');</script>
+</body></html>
